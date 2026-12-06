@@ -1,0 +1,145 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Wattana Kaenjuang and the tools used for this project.">
+  <title>About | Wattana Kaenjuang</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Wattana Kaenjuang<span>.</span></a>
+      <button class="navicon" aria-expanded="false" aria-controls="navLinks" aria-label="Open the menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" target="_self">Home</a></li>
+        <li><a href="projects.html" target="_self">Projects</a></li>
+        <li><a href="log.html" target="_self">Work Log</a></li>
+        <li><a href="about.html" class="active" target="_self">About</a></li>
+        <li><a href="contact.html" target="_self">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="section top">
+      <div class="wrap">
+        <p class="kicker">About</p>
+        <h1 class="page-title">Hello, I am Wattana</h1>
+
+        <div class="about-grid">
+
+          <figure class="about-figure">
+            <img src="images/images.jpg" alt="laptop" width="1536" height="1024">
+          </figure>
+
+          <div>
+            <p>
+              I am a student at Northern Marianas College and I live on Saipan. Before this class I
+              could open a browser and that was about it.
+            </p>
+            <p>
+              The first few weeks was just tags. Then fonts, then colors, then layout. The layout week
+              was the hardest for me. I did the grid assignment many times because the boxes
+              kept jumping around when I changed the window size. The problem was that I used
+              fixed widths in pixels and never noticed the page was wider than my screen.
+            </p>
+            <p>
+              My favorite part now is the boring part: naming things the same way every time and
+              leaving comments so I know what my own code does the next morning. I wasted a whole
+              night once looking for a missing semicolon.
+            </p>
+            <p>
+              Outside of class I like mobile/pc games and eating the same noodles every
+              week. None of that is on the site, but you asked who I am.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>What I actually used</h2>
+        <ul class="skill-list">
+          <li>HTML5 <span>structure, table, form</span></li>
+          <li>CSS <span>flexbox, grid, media queries</span></li>
+          <li>JavaScript <span>the menu button</span></li>
+          <li>Google Fonts <span>Lora and Source Sans 3</span></li>
+          <li>VS Code <span>editor and SFTP upload</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>Noise while I work</h2>
+        <p class="lead">
+          I cannot code in a quiet room. I put this short loop together for the site, so there is
+          an audio file here like the assignment asked for. No words, so it does not pull my
+          attention off the code.
+        </p>
+
+        <div class="audio-box">
+          <h3>Desk loop &middot; 30 seconds</h3>
+          <p>Soft synths, slow drums. Press play and leave it running while you read the rest.</p>
+          <audio controls preload="metadata">
+            <source src="audio/theme-loop.wav" type="audio/wav">
+            Your browser does not support the audio element. You can
+            <a href="audio/theme-loop.wav">download the file instead</a>.
+          </audio>
+        </div>
+
+        <p class="small spaced">
+          If nothing happens when you press play, try another browser.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>What is next</h2>
+        <p class="lead">
+          I want to learn Linux,
+          and a little more JavaScript so the project cards can open a real detail page. For now
+          the site is finished and handed in on time, which is the main thing.
+        </p>
+        <div class="btn-row spaced">
+          <a class="btn" href="contact.html" target="_self">Say hello</a>
+          <a class="btn btn-ghost" href="projects.html" target="_self">Look at the work</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; 2026 Wattana Kaenjuang. Built for CS222.</p>
+      <ul class="footer-links">
+        <li><a href="index.html" target="_self">Home</a></li>
+        <li><a href="log.html" target="_self">Work Log</a></li>
+        <li><a href="contact.html" target="_self">Contact</a></li>
+        <li><a href="https://code.visualstudio.com/docs" target="_blank" rel="noopener noreferrer">VS Code docs</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    const navIcon = document.querySelector('.navicon');
+    const navLinks = document.querySelector('.nav-links');
+    navIcon.addEventListener('click', () => {
+      const isExpanded = navIcon.getAttribute('aria-expanded') === 'true' || false;
+      navIcon.setAttribute('aria-expanded', !isExpanded);
+      const isOpen = navLinks.classList.toggle('open');
+      navIcon.setAttribute('aria-expanded', isOpen);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Table of all the work made during the CS222 semester.">
+  <title>Work Log | Wattana Kaenjuang</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Wattana Kaenjuang<span>.</span></a>
+      <button class="navicon" aria-expanded="false" aria-controls="navLinks" aria-label="Open the menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" target="_self">Home</a></li>
+        <li><a href="projects.html" target="_self">Projects</a></li>
+        <li><a href="log.html" class="active" target="_self">Work Log</a></li>
+        <li><a href="about.html" target="_self">About</a></li>
+        <li><a href="contact.html" target="_self">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="section top">
+      <div class="wrap">
+        <p class="kicker">Table</p>
+        <h1 class="page-title">Everything I built, in one table</h1>
+        <p class="lead">
+          I kept a notebook next to my laptop all semester. This page is that notebook, typed
+          out. The hours are rounded to the nearest hour, so do not read them like a time sheet.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <caption>CS222 work log, last updated December 5, 2026</caption>
+            <thead>
+              <tr>
+                <th scope="col">Work</th>
+                <th scope="col">Type</th>
+                <th scope="col">Tools used</th>
+                <th scope="col">Started</th>
+                <th scope="col">Finished</th>
+                <th scope="col">Hours</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Travel page (TSS)</td>
+                <td>Practice</td>
+                <td>CSS, custom font</td>
+                <td class="num">Oct 8</td>
+                <td class="num">Oct 11</td>
+                <td class="num">7</td>
+                <td class="done">Done</td>
+              </tr>
+              <tr>
+                <td>Grid layout</td>
+                <td>Layout</td>
+                <td>CSS grid</td>
+                <td class="num">Oct 18</td>
+                <td class="num">Oct 18</td>
+                <td class="num">3</td>
+                <td class="done">Done</td>
+              </tr>
+              <tr>
+                <td>Image map</td>
+                <td>Practice</td>
+                <td>HTML, CSS</td>
+                <td class="num">Nov 1</td>
+                <td class="num">Nov 1</td>
+                <td class="num">2</td>
+                <td class="done">Done</td>
+              </tr>
+              <tr>
+                <td>This website</td>
+                <td>Final</td>
+                <td>HTML, CSS, JS, FTP</td>
+                <td class="num">Nov 22</td>
+                <td class="num">Dec 6</td>
+                <td class="num">14</td>
+                <td class="wip">Done</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="5">Total hours</td>
+                <td class="num">26</td>
+                <td>4 of 4 started</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <h2 class="spaced">The one that took the longest</h2>
+
+        <p>
+          This website. Not because the code was hard, but because I kept changing the colors and
+          rewriting the paragraphs. The version you are looking at is the fourth one. My first
+          try had orange text on black and it looked like a restaurant menu.
+        </p>
+
+        <p>
+          The table was the part I had to look up the most. I did not know about caption or tfoot
+          before this page, and I broke the layout twice by putting a div inside a tr.
+        </p>
+
+        <div class="btn-row spaced">
+          <a class="btn" href="projects.html" target="_self">Back to projects</a>
+          <a class="btn btn-ghost" href="about.html" target="_self">About me</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; 2026 Wattana Kaenjuang. Built for CS222.</p>
+      <ul class="footer-links">
+        <li><a href="index.html" target="_self">Home</a></li>
+        <li><a href="projects.html" target="_self">Projects</a></li>
+        <li><a href="contact.html" target="_self">Contact</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table" target="_blank" rel="noopener noreferrer">Table docs</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    const navIcon = document.querySelector('.navicon');
+    const navLinks = document.querySelector('.nav-links');
+    navIcon.addEventListener('click', () => {
+      const isExpanded = navIcon.getAttribute('aria-expanded') === 'true' || false;
+      navIcon.setAttribute('aria-expanded', !isExpanded);
+      const isOpen = navLinks.classList.toggle('open');
+      navIcon.setAttribute('aria-expanded', isOpen);
+    });
+  </script>
+</body>
+</html>

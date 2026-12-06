@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Final project website for CS222 by Wattana Kaenjuang.">
+  <title>Wattana Kaenjuang | CS222 Final Project</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Wattana Kaenjuang<span>.</span></a>
+      <button class="navicon" aria-expanded="false" aria-controls="navLinks" aria-label="Open the menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active" target="_self">Home</a></li>
+        <li><a href="projects.html" target="_self">Projects</a></li>
+        <li><a href="log.html" target="_self">Work Log</a></li>
+        <li><a href="about.html" target="_self">About</a></li>
+        <li><a href="contact.html" target="_self">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div>
+          <p class="kicker">CS222 &middot; Final project</p>
+          <h1>Five pages, built from an empty file.</h1>
+          <p>
+            My name is Wattana Kaenjuang. This is the site I made for Web Design and
+            Programming. All five pages are hand written: HTML for the content, CSS for the
+            layout, and a small script for the menu button on phones.
+          </p>
+          <div class="btn-row">
+            <a class="btn" href="projects.html" target="_self">See the projects</a>
+            <a class="btn btn-ghost" href="contact.html" target="_self">Contact me</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="images/images.jpg" alt="laptop" width="1536" height="1024">
+        </figure>
+      </div>
+    </section>
+
+
+
+    <section class="section">
+      <div class="wrap">
+        <div class="facts">
+          <div class="fact">
+            <strong>5</strong>
+            <span>pages, all linked from the menu</span>
+          </div>
+          <div class="fact">
+            <strong>1</strong>
+            <span>stylesheet shared by every page</span>
+          </div>
+          <div class="fact">
+            <strong>26</strong>
+            <span>hours in my work this semester</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>About this site</h2>
+        </div>
+        <p>
+          I picked a black and orange color scheme because the lamp on my desk is orange and
+          I do most of this work at night. The body text is light grey instead of pure white,
+          because white on black gave me a headache after an hour.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; 2026 Wattana Kaenjuang. Built for CS222.</p>
+      <ul class="footer-links">
+        <li><a href="projects.html" target="_self">Projects</a></li>
+        <li><a href="log.html" target="_self">Work Log</a></li>
+        <li><a href="contact.html" target="_self">Contact</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Learn" target="_blank" rel="noopener noreferrer">MDN</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    const navIcon = document.querySelector('.navicon');
+    const navLinks = document.querySelector('.nav-links');
+    navIcon.addEventListener('click', () => {
+      const isExpanded = navIcon.getAttribute('aria-expanded') === 'true' || false;
+      navIcon.setAttribute('aria-expanded', !isExpanded);
+      const isOpen = navLinks.classList.toggle('open');
+      navIcon.setAttribute('aria-expanded', isOpen);
+    });
+  </script>
+</body>
+</html>
